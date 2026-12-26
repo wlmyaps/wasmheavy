@@ -1,5 +1,5 @@
 # wasmheavy
-🔵 **wasm file berat** ![file berat](https://img.shields.io/badge/warna-biru-blue)
+🔵 **wasm file berat** ![warna biru](https://img.shields.io/badge/file-berat)
 
 🟢 **wasm file update version**
 
